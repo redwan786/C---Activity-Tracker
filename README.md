@@ -17,7 +17,7 @@
 | `PerfLogs/` | 0 folder(s), 0 file(s) |
 | `Program Files/` | 45 folder(s), 1 file(s) |
 | `Program Files (x86)/` | 23 folder(s), 1 file(s) |
-| `ProgramData/` | 33 folder(s), 1 file(s) |
+| `ProgramData/` | 29 folder(s), 1 file(s) |
 | `Recovery/` | 0 folder(s), 1 file(s) |
 | `System Volume Information/` | 0 folder(s), 0 file(s) |
 | `tracker/` | 0 folder(s), 9 file(s) |
@@ -144,13 +144,10 @@
 |       ntuser.pol
 |   +---NVIDIA\
 |   +---NVIDIA Corporation\
-|   +---obs-studio\
-|   +---obs-studio-hook\
 |   +---Package Cache\
 |   +---Packages\
 |   +---PatchMyPC\
 |   +---regid.1991-06.com.microsoft\
-|   +---Riot Games\
 |   +---SoftwareDistribution\
 |   +---ssh\
 |   +---Start Menu\
@@ -160,7 +157,6 @@
 |   +---Whesvc\
 |   +---Windhawk\
 |   +---Windows Master Store\
-|   +---WPS\
 |   +---ZulerCoreTools\
 +---Recovery\
 |       ReAgentOld.xml
@@ -294,4 +290,4 @@
 |   +---WUModels\
 ```
 
-> Last updated: 2026-06-18 18:39
+> Last updated: 2026-06-18 19:36
