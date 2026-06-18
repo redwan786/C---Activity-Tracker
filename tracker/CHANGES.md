@@ -12,6 +12,462 @@
 
 ---
 <!--ENTRIES-->
+### `18/06/2026  Thursday  05:30:51 PM`  &nbsp; ![Added](https://img.shields.io/badge/Added-125-2ea44f?style=flat-square) ![Deleted](https://img.shields.io/badge/Deleted-75-d73a49?style=flat-square) ![Moved](https://img.shields.io/badge/Renamed%2FMoved-1-0969da?style=flat-square)
+
+| | Action | Type | Name | Path |
+|:-:|:--|:--|:--|:--|
+| 🔵 | **Renamed** | 📁 Folder | `f3155a2a-efea-41b9-8b33-168b1e825d14` | `C:\Users\Redwan\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CefCache\Default\blob_storage\3cb63759-b55c-4318-9698-3af0aefb97dc` → `C:\Users\Redwan\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CefCache\Default\blob_storage\f3155a2a-efea-41b9-8b33-168b1e825d14` |
+| 🟢 | **Added** | 📄 File | `$I52MQW4.ps1` | `C:\$Recycle.Bin\S-1-5-21-3607203203-1435904329-4271638450-1000\$I52MQW4.ps1` |
+| 🟢 | **Added** | 📄 File | `$I8WZQTC.ps1` | `C:\$Recycle.Bin\S-1-5-21-3607203203-1435904329-4271638450-1000\$I8WZQTC.ps1` |
+| 🟢 | **Added** | 📄 File | `$R52MQW4.ps1` | `C:\$Recycle.Bin\S-1-5-21-3607203203-1435904329-4271638450-1000\$R52MQW4.ps1` |
+| 🟢 | **Added** | 📄 File | `$R8WZQTC.ps1` | `C:\$Recycle.Bin\S-1-5-21-3607203203-1435904329-4271638450-1000\$R8WZQTC.ps1` |
+| 🟢 | **Added** | 📄 File | `6525424404708549186_data.dat` | `C:\ProgramData\Microsoft\Diagnosis\AggregatorStorage\Triggers\6525424404708549186_data.dat` |
+| 🟢 | **Added** | 📄 File | `6525424404708549186_trigger.dat` | `C:\ProgramData\Microsoft\Diagnosis\AggregatorStorage\Triggers\6525424404708549186_trigger.dat` |
+| 🟢 | **Added** | 📄 File | `MessageBus_28592.log` | `C:\ProgramData\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus_28592.log` |
+| 🟢 | **Added** | 📄 File | `MessageBus_2872.log` | `C:\ProgramData\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus_2872.log` |
+| 🟢 | **Added** | 📄 File | `MessageBus_30640.log` | `C:\ProgramData\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus_30640.log` |
+| 🟢 | **Added** | 📄 File | `MessageBus_6336.log_backup` | `C:\ProgramData\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus_6336.log_backup` |
+| 🟢 | **Added** | 📄 File | `MessageBus_6336_0x2AECCB5A1C0.log` | `C:\ProgramData\NVIDIA Corporation\NVIDIA App\MessageBus\MessageBus_6336_0x2AECCB5A1C0.log` |
+| 🟢 | **Added** | 📄 File | `AudioDriver_nvcontainer_260618_172734__0.log` | `C:\ProgramData\NVIDIA Corporation\NvVAD\AudioDriver_nvcontainer_260618_172734__0.log` |
+| 🟢 | **Added** | 📄 File | `UpdateSessionOrchestration.504543a5-f76a-4017-8bb1-6bc76385570a.3.etl` | `C:\ProgramData\USOShared\Logs\System\UpdateSessionOrchestration.504543a5-f76a-4017-8bb1-6bc76385570a.3.etl` |
+| 🟢 | **Added** | 📄 File | `perftrack_summary_2026-06-18_11_23_49_221.json` | `C:\ProgramData\Whesvc\perftrack_summary\perftrack_summary_2026-06-18_11_23_49_221.json` |
+| 🟢 | **Added** | 📄 File | `pool_tags_summary_2026-06-18_11_14_11_261.json` | `C:\ProgramData\Whesvc\pool_tags_summary\pool_tags_summary_2026-06-18_11_14_11_261.json` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_14564_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_14564_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_14736_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_14736_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_16568_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_16568_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_18472_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_18472_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_21076_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_21076_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_24284_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_24284_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_2872_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_2872_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_29724_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_29724_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_30100_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_30100_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_30132_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_30132_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_30640_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_30640_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_5044_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_5044_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `5880_134262037690668437_6336_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_6336_explorer-details-better-file-sizes` |
+| 🟢 | **Added** | 📄 File | `f_0035f9` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035f9` |
+| 🟢 | **Added** | 📄 File | `f_0035fa` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035fa` |
+| 🟢 | **Added** | 📄 File | `f_0035fb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035fb` |
+| 🟢 | **Added** | 📄 File | `65b2` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_gighmmpiobklfepjocnamgkkbiglidom_0.indexeddb.blob\1\65\65b2` |
+| 🟢 | **Added** | 📄 File | `762e` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.blob\1\76\762e` |
+| 🟢 | **Added** | 📄 File | `001463.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.leveldb\001463.log` |
+| 🟢 | **Added** | 📄 File | `001465.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.leveldb\001465.ldb` |
+| 🟢 | **Added** | 📄 File | `019675.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019675.ldb` |
+| 🟢 | **Added** | 📄 File | `019677.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019677.ldb` |
+| 🟢 | **Added** | 📄 File | `019678.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019678.log` |
+| 🟢 | **Added** | 📄 File | `019679.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019679.ldb` |
+| 🟢 | **Added** | 📄 File | `007602.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\gighmmpiobklfepjocnamgkkbiglidom\007602.ldb` |
+| 🟢 | **Added** | 📄 File | `Session_13426255826733528` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Sessions\Session_13426255826733528` |
+| 🟢 | **Added** | 📄 File | `Session_13426255837516629` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Sessions\Session_13426255837516629` |
+| 🟢 | **Added** | 📄 File | `f_0004e3` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Cache\Cache_Data\f_0004e3` |
+| 🟢 | **Added** | 📄 File | `f_0004e4` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Cache\Cache_Data\f_0004e4` |
+| 🟢 | **Added** | 📄 File | `43756cb1d4628a84_0` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Code Cache\js\43756cb1d4628a84_0` |
+| 🟢 | **Added** | 📄 File | `191` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\IndexedDB\https_claude.ai_0.indexeddb.blob\1\01\191` |
+| 🟢 | **Added** | 📄 File | `000175.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000175.log` |
+| 🟢 | **Added** | 📄 File | `000177.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000177.ldb` |
+| 🟢 | **Added** | 📄 File | `UrlBilling.store.4_13426255658990975` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlBilling.store.4_13426255658990975` |
+| 🟢 | **Added** | 📄 File | `UrlMalBin.store.4_13426255658985584` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalBin.store.4_13426255658985584` |
+| 🟢 | **Added** | 📄 File | `UrlMalware.store.4_13426255658977523` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalware.store.4_13426255658977523` |
+| 🟢 | **Added** | 📄 File | `UrlSoceng.store.4_13426255658769818` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSoceng.store.4_13426255658769818` |
+| 🟢 | **Added** | 📄 File | `UrlSubresourceFilter.store.4_13426255658995035` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSubresourceFilter.store.4_13426255658995035` |
+| 🟢 | **Added** | 📄 File | `UrlUws.store.4_13426255658981942` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlUws.store.4_13426255658981942` |
+| 🟢 | **Added** | 📄 File | `005362.ldb` | `C:\Users\Redwan\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\iiclaphjclecagpkkaacljnpcppnoibi\005362.ldb` |
+| 🟢 | **Added** | 📄 File | `005364.ldb` | `C:\Users\Redwan\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\iiclaphjclecagpkkaacljnpcppnoibi\005364.ldb` |
+| 🟢 | **Added** | 📄 File | `005365.log` | `C:\Users\Redwan\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\iiclaphjclecagpkkaacljnpcppnoibi\005365.log` |
+| 🟢 | **Added** | 📄 File | `005366.ldb` | `C:\Users\Redwan\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\iiclaphjclecagpkkaacljnpcppnoibi\005366.ldb` |
+| 🟢 | **Added** | 📄 File | `01c5cb21ab1d4fd56e65159d6c36cd5db1f647e1.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\01c5cb21ab1d4fd56e65159d6c36cd5db1f647e1.tbres` |
+| 🟢 | **Added** | 📄 File | `FvSDKClient6336.log` | `C:\Users\Redwan\AppData\Local\NVIDIA Corporation\FrameViewSDK\FvSDKClient6336.log` |
+| 🟢 | **Added** | 📄 File | `6959b211-e8f4-45fc-a947-93ab2d8f1e68.tmp` | `C:\Users\Redwan\AppData\Local\Temp\6959b211-e8f4-45fc-a947-93ab2d8f1e68.tmp` |
+| 🟢 | **Added** | 📄 File | `891bf3fb-9791-4a59-aa9d-316db9e29152.tmp` | `C:\Users\Redwan\AppData\Local\Temp\891bf3fb-9791-4a59-aa9d-316db9e29152.tmp` |
+| 🟢 | **Added** | 📄 File | `8b652896-212f-4c2d-bcb6-76f03a23ece3.tmp` | `C:\Users\Redwan\AppData\Local\Temp\8b652896-212f-4c2d-bcb6-76f03a23ece3.tmp` |
+| 🟢 | **Added** | 📄 File | `a5031151-53e5-4a5a-a985-a8625a034c88.tmp` | `C:\Users\Redwan\AppData\Local\Temp\a5031151-53e5-4a5a-a985-a8625a034c88.tmp` |
+| 🟢 | **Added** | 📄 File | `d0f33dd8-fc40-48ab-adf1-de23dd18e3ce.tmp` | `C:\Users\Redwan\AppData\Local\Temp\d0f33dd8-fc40-48ab-adf1-de23dd18e3ce.tmp` |
+| 🟢 | **Added** | 📄 File | `28DF4F31B02F` | `C:\Users\Redwan\AppData\Roaming\Telegram Desktop\tdata\user_data\cache\0\A8\28DF4F31B02F` |
+| 🟢 | **Added** | 📄 File | `waasmedic.20260618_111350_461.etl` | `C:\Windows\Logs\waasmedic\waasmedic.20260618_111350_461.etl` |
+| 🟢 | **Added** | 📄 File | `waasmedic.20260618_111936_402.etl` | `C:\Windows\Logs\waasmedic\waasmedic.20260618_111936_402.etl` |
+| 🟢 | **Added** | 📄 File | `waasmedic.20260618_113213_365.etl` | `C:\Windows\Logs\waasmedic\waasmedic.20260618_113213_365.etl` |
+| 🟢 | **Added** | 📄 File | `ScreenOnPowerStudyTraceSession-2026-06-18-17-19-36.etl` | `C:\Windows\System32\SleepStudy\ScreenOn\ScreenOnPowerStudyTraceSession-2026-06-18-17-19-36.etl` |
+| 🟢 | **Added** | 📄 File | `pool_tags_summary_2026-06-18_11_14_11_261.json` | `C:\Windows\Temp\DiagOutputDir\Whesvc\default\pool_tags_summary_2026-06-18_11_14_11_261.json` |
+| 🟢 | **Added** | 📄 File | `perftrack_summary_2026-06-18_11_23_49_221.json` | `C:\Windows\Temp\DiagOutputDir\Whesvc\perf\perftrack_summary_2026-06-18_11_23_49_221.json` |
+| 🟢 | **Added** | 📄 File | `REDWAN-20260618-1715.log` | `C:\Windows\Temp\REDWAN-20260618-1715.log` |
+| 🔴 | **Deleted** | 📁 Folder | `{C2D55259-9088-4AEA-A79F-C3B266153573}` | `C:\ProgramData\Microsoft\Windows Defender\Scans\History\Results\Quick\{C2D55259-9088-4AEA-A79F-C3B266153573}` |
+| 🔴 | **Deleted** | 📁 Folder | `{0113A1A9-F595-4FC8-BE6D-F173F38BBB74}` | `C:\ProgramData\Microsoft\Windows Defender\Scans\History\Results\Resource\{0113A1A9-F595-4FC8-BE6D-F173F38BBB74}` |
+| 🔴 | **Deleted** | 📁 Folder | `{4F9FBDEB-F8FD-4BD5-A5C9-C2D4CF6C295B}` | `C:\ProgramData\Microsoft\Windows Defender\Scans\History\Results\Resource\{4F9FBDEB-F8FD-4BD5-A5C9-C2D4CF6C295B}` |
+| 🔴 | **Deleted** | 📁 Folder | `{CA35748B-58F4-42CD-A964-34376F2ACD35}` | `C:\ProgramData\Microsoft\Windows Defender\Scans\History\Results\Resource\{CA35748B-58F4-42CD-A964-34376F2ACD35}` |
+| 🔴 | **Deleted** | 📄 File | `AudioDriver_nvcontainer_260617_160251__0.log` | `C:\ProgramData\NVIDIA Corporation\NvVAD\AudioDriver_nvcontainer_260617_160251__0.log` |
+| 🔴 | **Deleted** | 📄 File | `perftrack_summary_2026-06-18_08_22_01_425.json` | `C:\ProgramData\Whesvc\perftrack_summary\perftrack_summary_2026-06-18_08_22_01_425.json` |
+| 🔴 | **Deleted** | 📄 File | `pool_tags_summary_2026-06-18_02_17_56_129.json` | `C:\ProgramData\Whesvc\pool_tags_summary\pool_tags_summary_2026-06-18_02_17_56_129.json` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_11064_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_11064_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_1116_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_1116_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_17668_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_17668_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_18116_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_18116_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_18404_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_18404_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_24460_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_24460_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_24748_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_24748_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_24928_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_24928_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_25508_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_25508_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_26084_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_26084_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_26584_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_26584_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_6216_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_6216_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_8748_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_8748_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `5880_134262037690668437_9176_explorer-details-better-file-sizes` | `C:\ProgramData\Windhawk\Engine\ModsWritable\mod-status\5880_134262037690668437_9176_explorer-details-better-file-sizes` |
+| 🔴 | **Deleted** | 📁 Folder | `f_0035ee` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035ee` |
+| 🔴 | **Deleted** | 📁 Folder | `f_0035ef` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035ef` |
+| 🔴 | **Deleted** | 📁 Folder | `f_0035f1` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data\f_0035f1` |
+| 🔴 | **Deleted** | 📁 Folder | `6599` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_gighmmpiobklfepjocnamgkkbiglidom_0.indexeddb.blob\1\65\6599` |
+| 🔴 | **Deleted** | 📁 Folder | `7601` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.blob\1\76\7601` |
+| 🔴 | **Deleted** | 📄 File | `001459.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.leveldb\001459.log` |
+| 🔴 | **Deleted** | 📄 File | `001461.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\chrome-extension_oeopbcgkkoapgobdbedcemjljbihmemj_0.indexeddb.leveldb\001461.ldb` |
+| 🔴 | **Deleted** | 📄 File | `019657.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019657.ldb` |
+| 🔴 | **Deleted** | 📄 File | `019659.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019659.ldb` |
+| 🔴 | **Deleted** | 📄 File | `019660.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019660.log` |
+| 🔴 | **Deleted** | 📄 File | `019661.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bhmmomiinigofkjcapegjjndpbikblnp\019661.ldb` |
+| 🔴 | **Deleted** | 📄 File | `007599.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\gighmmpiobklfepjocnamgkkbiglidom\007599.ldb` |
+| 🔴 | **Deleted** | 📄 File | `007601.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\gighmmpiobklfepjocnamgkkbiglidom\007601.ldb` |
+| 🔴 | **Deleted** | 📁 Folder | `Session_13426254382340284` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Sessions\Session_13426254382340284` |
+| 🔴 | **Deleted** | 📁 Folder | `Session_13426254544219911` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 1\Sessions\Session_13426254544219911` |
+| 🔴 | **Deleted** | 📁 Folder | `f_0004df` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Cache\Cache_Data\f_0004df` |
+| 🔴 | **Deleted** | 📁 Folder | `f_0004e0` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Cache\Cache_Data\f_0004e0` |
+| 🔴 | **Deleted** | 📁 Folder | `174` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\IndexedDB\https_claude.ai_0.indexeddb.blob\1\01\174` |
+| 🔴 | **Deleted** | 📄 File | `000167.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000167.ldb` |
+| 🔴 | **Deleted** | 📄 File | `000170.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000170.ldb` |
+| 🔴 | **Deleted** | 📄 File | `000172.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000172.ldb` |
+| 🔴 | **Deleted** | 📄 File | `000173.log` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000173.log` |
+| 🔴 | **Deleted** | 📄 File | `000174.ldb` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Profile 22\Local Storage\leveldb\000174.ldb` |
+| 🔴 | **Deleted** | 📄 File | `UrlBilling.store.4_13426252048767728` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlBilling.store.4_13426252048767728` |
+| 🔴 | **Deleted** | 📄 File | `UrlMalBin.store.4_13426252048765354` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalBin.store.4_13426252048765354` |
+| 🔴 | **Deleted** | 📄 File | `UrlMalware.store.4_13426252048759876` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlMalware.store.4_13426252048759876` |
+| 🔴 | **Deleted** | 📄 File | `UrlSoceng.store.4_13426252048713317` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSoceng.store.4_13426252048713317` |
+| 🔴 | **Deleted** | 📄 File | `UrlSubresourceFilter.store.4_13426244857295242` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlSubresourceFilter.store.4_13426244857295242` |
+| 🔴 | **Deleted** | 📄 File | `UrlUws.store.4_13426252048762481` | `C:\Users\Redwan\AppData\Local\Google\Chrome\User Data\Safe Browsing\UrlUws.store.4_13426252048762481` |
+| 🔴 | **Deleted** | 📄 File | `005358.log` | `C:\Users\Redwan\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\iiclaphjclecagpkkaacljnpcppnoibi\005358.log` |
+| 🔴 | **Deleted** | 📄 File | `089d66ba04a8cec4bdc5267f42f39cf84278bb67.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\089d66ba04a8cec4bdc5267f42f39cf84278bb67.tbres` |
+| 🔴 | **Deleted** | 📄 File | `3830aeac6a59b469ee3d5c367197df760453f742.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\3830aeac6a59b469ee3d5c367197df760453f742.tbres` |
+| 🔴 | **Deleted** | 📄 File | `39680947344f75b7bfd4f51bd8be1bdb51101775.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\39680947344f75b7bfd4f51bd8be1bdb51101775.tbres` |
+| 🔴 | **Deleted** | 📄 File | `5a2a7058cf8d1e56c20e6b19a7c48eb2386d141b.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\5a2a7058cf8d1e56c20e6b19a7c48eb2386d141b.tbres` |
+| 🔴 | **Deleted** | 📄 File | `8ae9f0c30ea1668425d0f7d6255d597ead710776.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\8ae9f0c30ea1668425d0f7d6255d597ead710776.tbres` |
+| 🔴 | **Deleted** | 📄 File | `ce1dca8a9cdc2f790f3d2506ef7f093e1f0fd27a.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\ce1dca8a9cdc2f790f3d2506ef7f093e1f0fd27a.tbres` |
+| 🔴 | **Deleted** | 📄 File | `f036564d8b727dbe99499799c7e51936a642f62a.tbres` | `C:\Users\Redwan\AppData\Local\Microsoft\TokenBroker\Cache\f036564d8b727dbe99499799c7e51936a642f62a.tbres` |
+| 🔴 | **Deleted** | 📄 File | `1079e1a9-9652-461e-b611-d1476e7bbacb.tmp` | `C:\Users\Redwan\AppData\Local\Temp\1079e1a9-9652-461e-b611-d1476e7bbacb.tmp` |
+| 🔴 | **Deleted** | 📄 File | `b68e7769-2ed4-4129-b427-12aa4bd81e2f.tmp` | `C:\Users\Redwan\AppData\Local\Temp\b68e7769-2ed4-4129-b427-12aa4bd81e2f.tmp` |
+| 🔴 | **Deleted** | 📄 File | `d75b0ea1-8e59-4605-a511-c4a7009709b7.tmp` | `C:\Users\Redwan\AppData\Local\Temp\d75b0ea1-8e59-4605-a511-c4a7009709b7.tmp` |
+| 🔴 | **Deleted** | 📄 File | `waasmedic.20260611_211329_562.etl` | `C:\Windows\Logs\waasmedic\waasmedic.20260611_211329_562.etl` |
+| 🔴 | **Deleted** | 📄 File | `waasmedic.20260611_211728_657.etl` | `C:\Windows\Logs\waasmedic\waasmedic.20260611_211728_657.etl` |
+| 🔴 | **Deleted** | 📄 File | `pool_tags_summary_2026-06-18_10_43_10_992.json` | `C:\Windows\Temp\DiagOutputDir\Whesvc\default\pool_tags_summary_2026-06-18_10_43_10_992.json` |
+| 🔴 | **Deleted** | 📄 File | `perftrack_summary_2026-06-18_11_05_18_580.json` | `C:\Windows\Temp\DiagOutputDir\Whesvc\perf\perftrack_summary_2026-06-18_11_05_18_580.json` |
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d129</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d0\d129</code></summary>
+
+```
+📁 d129/
+    📄 13266
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d63</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d1\d63</code></summary>
+
+```
+📁 d63/
+    📄 13200
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d139</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d10\d139</code></summary>
+
+```
+📁 d139/
+    📄 13276
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d141</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d12\d141</code></summary>
+
+```
+📁 d141/
+    📄 13278
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d143</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d14\d143</code></summary>
+
+```
+📁 d143/
+    📄 13280
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d145</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d16\d145</code></summary>
+
+```
+📁 d145/
+    📄 13282
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d83</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d21\d83</code></summary>
+
+```
+📁 d83/
+    📄 13220
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d65</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d3\d65</code></summary>
+
+```
+📁 d65/
+    📄 13202
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d10</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d32\d10</code></summary>
+
+```
+📁 d10/
+    📄 13298
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d12</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d34\d12</code></summary>
+
+```
+📁 d12/
+    📄 13300
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d14</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d36\d14</code></summary>
+
+```
+📁 d14/
+    📄 13302
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d16</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d38\d16</code></summary>
+
+```
+📁 d16/
+    📄 13304
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d133</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d4\d133</code></summary>
+
+```
+📁 d133/
+    📄 13270
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d18</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d40\d18</code></summary>
+
+```
+📁 d18/
+    📄 13306
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d20</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d42\d20</code></summary>
+
+```
+📁 d20/
+    📄 13308
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d22</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d44\d22</code></summary>
+
+```
+📁 d22/
+    📄 13310
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d109</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d47\d109</code></summary>
+
+```
+📁 d109/
+    📄 13246
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d26</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d48\d26</code></summary>
+
+```
+📁 d26/
+    📄 13314
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d111</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d49\d111</code></summary>
+
+```
+📁 d111/
+    📄 13248
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d67</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d5\d67</code></summary>
+
+```
+📁 d67/
+    📄 13204
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d34</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d56\d34</code></summary>
+
+```
+📁 d34/
+    📄 13322
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d135</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d6\d135</code></summary>
+
+```
+📁 d135/
+    📄 13272
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d55</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d60\d55</code></summary>
+
+```
+📁 d55/
+    📄 13192
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d57</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d62\d57</code></summary>
+
+```
+📁 d57/
+    📄 13194
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d61</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d66\d61</code></summary>
+
+```
+📁 d61/
+    📄 13198
+```
+
+</details>
+
+<details open>
+<summary>🟢 <b>Added folder</b> <code>d69</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d7\d69</code></summary>
+
+```
+📁 d69/
+    📄 13206
+```
+
+</details>
+
+<details>
+<summary>🔴 <b>Deleted folder</b> <code>d116</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d31\d116</code></summary>
+
+```
+📁 d116/
+    📁 9478/
+```
+
+</details>
+
+<details>
+<summary>🔴 <b>Deleted folder</b> <code>d27</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d32\d27</code></summary>
+
+```
+📁 d27/
+    📁 13164/
+```
+
+</details>
+
+<details>
+<summary>🔴 <b>Deleted folder</b> <code>d41</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d46\d41</code></summary>
+
+```
+📁 d41/
+    📁 13178/
+```
+
+</details>
+
+<details>
+<summary>🔴 <b>Deleted folder</b> <code>d49</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d54\d49</code></summary>
+
+```
+📁 d49/
+    📁 13186/
+```
+
+</details>
+
+<details>
+<summary>🔴 <b>Deleted folder</b> <code>d76</code> &mdash; 1 folder(s), 1 file(s) &nbsp; <code>C:\Users\Redwan\AppData\Local\Google\DriveFS\109080184106280033681\content_cache\d62\d76</code></summary>
+
+```
+📁 d76/
+    📁 11854/
+```
+
+</details>
+
+---
+
 ### `18/06/2026  Thursday  03:38:20 PM`  &nbsp; ![Added](https://img.shields.io/badge/Added-1229-2ea44f?style=flat-square) ![Deleted](https://img.shields.io/badge/Deleted-551-d73a49?style=flat-square) ![Moved](https://img.shields.io/badge/Renamed%2FMoved-8-0969da?style=flat-square)
 
 | | Action | Type | Name | Path |
@@ -3279,6 +3735,7 @@
 </details>
 
 ---
+
 
 
 

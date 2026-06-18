@@ -27,7 +27,7 @@
 ## Full Folder Tree
 
 ```Folder PATH listing
-Volume serial number is 00000245 2262:D77C
+Volume serial number is 00000256 2262:D77C
 C:\
 |   .gitignore
 |   DumpStack.log
@@ -88291,8 +88291,6 @@ C:\
     |   +---SystemRestore
     |   +---Telephony
     |   +---waasmedic
-    |   |       waasmedic.20260611_211329_562.etl
-    |   |       waasmedic.20260611_211728_657.etl
     |   |       waasmedic.20260611_221728_947.etl
     |   |       waasmedic.20260611_231728_964.etl
     |   |       waasmedic.20260612_001045_542.etl
@@ -88484,6 +88482,8 @@ C:\
     |   |       waasmedic.20260618_092950_082.etl
     |   |       waasmedic.20260618_094907_364.etl
     |   |       waasmedic.20260618_095032_559.etl
+    |   |       waasmedic.20260618_111350_461.etl
+    |   |       waasmedic.20260618_111936_402.etl
     |   |       
     |   +---WindowsBackup
     |   +---WindowsUpdate
@@ -465552,6 +465552,7 @@ C:\
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-12-55-52.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-15-19-50.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-15-44-37.etl
+    |   |           ScreenOnPowerStudyTraceSession-2026-06-18-17-19-36.etl
     |   |           
     |   +---slmgr
     |   |   \---0409
@@ -483238,19 +483239,20 @@ C:\
     |   |   REDWAN-20260618-1304.log
     |   |   REDWAN-20260618-1325.log
     |   |   REDWAN-20260618-1549.log
+    |   |   REDWAN-20260618-1715.log
     |   |   whesvc_hang_trace.etl
     |   |   whesvc_input_delays_snap.etl
     |   |   
     |   +---DiagOutputDir
     |   |   \---Whesvc
     |   |       +---default
-    |   |       |   |   pool_tags_summary_2026-06-18_10_43_10_992.json
+    |   |       |   |   pool_tags_summary_2026-06-18_11_14_11_261.json
     |   |       |   |   
     |   |       |   \---whesvc_hang_trace_2026-06-18_09_00_08_848
     |   |       |           whesvc_hang_trace_2026-06-18_09_00_08_848.etl
     |   |       |           
     |   |       +---perf
-    |   |       |   |   perftrack_summary_2026-06-18_11_05_18_580.json
+    |   |       |   |   perftrack_summary_2026-06-18_11_23_49_221.json
     |   |       |   |   sys_perf_input_delays_2026-06-17_14_05_36_561.json
     |   |       |   |   
     |   |       |   +---whesvc_input_delays_snap_2026-06-18_09_19_56_868
@@ -678331,4 +678333,4 @@ C:\
             
 ```
 
-> Last updated: 2026-06-18 17:08
+> Last updated: 2026-06-18 17:30
