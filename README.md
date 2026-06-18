@@ -26,10 +26,11 @@
 ## Full Folder Tree
 
 ```Folder PATH listing
-Volume serial number is 00000255 2262:D77C
+Volume serial number is 00000220 2262:D77C
 C:\
 |   .gitignore
 |   DumpStack.log
+|   README.md
 |   
 +---ExtensionsOwn
 |   |   c.txt
@@ -39538,6 +39539,9 @@ C:\
 |   |   |   |   |           NvPluginWatchdog.dll
 |   |   |   |   |           
 |   |   |   |   +---Session
+|   |   |   |   |   +---NvCpl
+|   |   |   |   |   |       nvxdsyncplugin.dll
+|   |   |   |   |   |       
 |   |   |   |   |   \---NVIDIA App
 |   |   |   |   |           NvDriverDiagnostics.dll
 |   |   |   |   |           NvDriverDiagnostics.json
@@ -88267,12 +88271,7 @@ C:\
     |   |       
     |   +---SetupCleanupTask
     |   +---SetupRecoveryDataTask
-    |   |       diagerr.xml
-    |   |       diagwrn.xml
-    |   |       setupact.log
-    |   |       
     |   +---SIH
-    |   |       SIH.20260611.142917.367.1.etl
     |   |       SIH.20260612.145317.608.1.etl
     |   |       SIH.20260613.212834.303.1.etl
     |   |       SIH.20260614.193834.540.1.etl
@@ -88283,8 +88282,6 @@ C:\
     |   +---SystemRestore
     |   +---Telephony
     |   +---waasmedic
-    |   |       waasmedic.20260611_193926_465.etl
-    |   |       waasmedic.20260611_210809_832.etl
     |   |       waasmedic.20260611_211329_562.etl
     |   |       waasmedic.20260611_211728_657.etl
     |   |       waasmedic.20260611_221728_947.etl
@@ -88476,19 +88473,11 @@ C:\
     |   |       waasmedic.20260618_072710_286.etl
     |   |       waasmedic.20260618_092110_697.etl
     |   |       waasmedic.20260618_092950_082.etl
+    |   |       waasmedic.20260618_094907_364.etl
+    |   |       waasmedic.20260618_095032_559.etl
     |   |       
     |   +---WindowsBackup
     |   +---WindowsUpdate
-    |   |       WindowsUpdate.20260610.205025.260.1.etl
-    |   |       WindowsUpdate.20260610.212324.477.1.etl
-    |   |       WindowsUpdate.20260610.213413.343.1.etl
-    |   |       WindowsUpdate.20260610.221110.577.1.etl
-    |   |       WindowsUpdate.20260611.004026.084.1.etl
-    |   |       WindowsUpdate.20260611.005522.907.1.etl
-    |   |       WindowsUpdate.20260611.142918.402.1.etl
-    |   |       WindowsUpdate.20260611.142918.402.2.etl
-    |   |       WindowsUpdate.20260611.142918.402.3.etl
-    |   |       WindowsUpdate.20260611.142918.402.4.etl
     |   |       WindowsUpdate.20260611.203738.554.1.etl
     |   |       WindowsUpdate.20260611.205848.196.1.etl
     |   |       WindowsUpdate.20260612.002714.023.1.etl
@@ -91986,8 +91975,10 @@ C:\
     |   |   DLLHOST.EXE-9B6FC840.pf
     |   |   DLLHOST.EXE-9C376A75.pf
     |   |   DLLHOST.EXE-A8839C15.pf
+    |   |   DLLHOST.EXE-B43976F9.pf
     |   |   DLLHOST.EXE-D3DF2C65.pf
     |   |   DLLHOST.EXE-D7BFBC80.pf
+    |   |   DLLHOST.EXE-EA533AAF.pf
     |   |   DLLHOST.EXE-FFB733BF.pf
     |   |   DRVINST.EXE-4CB4314A.pf
     |   |   DSAARCDETECT64.EXE-442FFE84.pf
@@ -92074,6 +92065,7 @@ C:\
     |   |   MONOTIFICATIONUX.EXE-E96E37B7.pf
     |   |   MOUSOCOREWORKER.EXE-722A3235.pf
     |   |   MPCMDRUN.EXE-1ECF70B5.pf
+    |   |   MSCORSVW.EXE-57D17DAF.pf
     |   |   MSEDGE.EXE-78F14B85.pf
     |   |   MSEDGE.EXE-78F14B86.pf
     |   |   MSEDGE.EXE-78F14B87.pf
@@ -92142,6 +92134,7 @@ C:\
     |   |   MSPCMANAGERCORE.EXE-8A1F5C2B.pf
     |   |   MV.EXE-50F0BA08.pf
     |   |   NGEN.EXE-AE594A6B.pf
+    |   |   NGEN.EXE-EC3F9239.pf
     |   |   NGENTASK.EXE-4F8BD802.pf
     |   |   NGENTASK.EXE-BB7F7010.pf
     |   |   NISSRV.EXE-CE6DD6A0.pf
@@ -92211,6 +92204,7 @@ C:\
     |   |   RUNDLL32.EXE-467448AC.pf
     |   |   RUNDLL32.EXE-4FE737E3.pf
     |   |   RUNDLL32.EXE-63E1E923.pf
+    |   |   RUNDLL32.EXE-9158AEB2.pf
     |   |   RUNDLL32.EXE-D0B81AEC.pf
     |   |   RUNDLL32.EXE-DC07A14B.pf
     |   |   RUNDLL32.EXE-E71FE7DB.pf
@@ -463896,8 +463890,6 @@ C:\
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.001
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.002
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.003
-    |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.004
-    |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.005
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.006
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.007
     |   |       |   ZWDAutoTrace{8B56ACF6-2333-4455-8FCE-03775765B08A}.etl.008
@@ -463918,8 +463910,6 @@ C:\
     |   |       |           iclsClient.etl.004
     |   |       |           iclsClient.etl.005
     |   |       |           iclsClient.etl.006
-    |   |       |           iclsClient.etl.007
-    |   |       |           iclsClient.etl.008
     |   |       |           iclsClient.etl.009
     |   |       |           iclsClient.etl.010
     |   |       |           iclsClient.etl.011
@@ -463934,8 +463924,6 @@ C:\
     |   |       |           iclsProxy.etl.004
     |   |       |           iclsProxy.etl.005
     |   |       |           iclsProxy.etl.006
-    |   |       |           iclsProxy.etl.007
-    |   |       |           iclsProxy.etl.008
     |   |       |           iclsProxy.etl.009
     |   |       |           iclsProxy.etl.010
     |   |       |           iclsProxy.etl.011
@@ -463950,8 +463938,6 @@ C:\
     |   |       |           IntelPTTEKRecertification.etl.004
     |   |       |           IntelPTTEKRecertification.etl.005
     |   |       |           IntelPTTEKRecertification.etl.006
-    |   |       |           IntelPTTEKRecertification.etl.007
-    |   |       |           IntelPTTEKRecertification.etl.008
     |   |       |           IntelPTTEKRecertification.etl.009
     |   |       |           IntelPTTEKRecertification.etl.010
     |   |       |           IntelPTTEKRecertification.etl.011
@@ -463966,8 +463952,6 @@ C:\
     |   |       |           SocketHeciServer.etl.004
     |   |       |           SocketHeciServer.etl.005
     |   |       |           SocketHeciServer.etl.006
-    |   |       |           SocketHeciServer.etl.007
-    |   |       |           SocketHeciServer.etl.008
     |   |       |           SocketHeciServer.etl.009
     |   |       |           SocketHeciServer.etl.010
     |   |       |           SocketHeciServer.etl.011
@@ -463982,8 +463966,6 @@ C:\
     |   |       |           TPMProvisioningService.etl.004
     |   |       |           TPMProvisioningService.etl.005
     |   |       |           TPMProvisioningService.etl.006
-    |   |       |           TPMProvisioningService.etl.007
-    |   |       |           TPMProvisioningService.etl.008
     |   |       |           TPMProvisioningService.etl.009
     |   |       |           TPMProvisioningService.etl.010
     |   |       |           TPMProvisioningService.etl.011
@@ -465429,9 +465411,6 @@ C:\
     |   |       WWAHost.exe.mui
     |   |       
     |   +---SleepStudy
-    |   |   |   sleepstudy-trace-2026-05-20-23-19-28.etl
-    |   |   |   sleepstudy-trace-2026-05-21-02-30-40.etl
-    |   |   |   sleepstudy-trace-2026-05-21-03-13-25.etl
     |   |   |   sleepstudy-trace-2026-06-01-12-24-56.etl
     |   |   |   sleepstudy-trace-2026-06-01-12-59-42.etl
     |   |   |   sleepstudy-trace-2026-06-04-07-34-05.etl
@@ -465440,15 +465419,6 @@ C:\
     |   |   |   SleepStudyTraceSession.etl
     |   |   |   
     |   |   \---ScreenOn
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-20-26-40.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-20-32-15.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-21-17-26.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-21-33-22.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-21-56-39.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-20-22-55-34.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-21-02-05-55.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-21-03-01-03.etl
-    |   |           ScreenOnPowerStudyTraceSession-2026-05-21-03-28-34.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-05-21-17-26-03.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-05-22-00-36-47.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-05-22-01-00-34.etl
@@ -465572,6 +465542,7 @@ C:\
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-08-02-56.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-12-55-52.etl
     |   |           ScreenOnPowerStudyTraceSession-2026-06-18-15-19-50.etl
+    |   |           ScreenOnPowerStudyTraceSession-2026-06-18-15-44-37.etl
     |   |           
     |   +---slmgr
     |   |   \---0409
@@ -465927,15 +465898,16 @@ C:\
     |   +---sru
     |   |       SRU.chk
     |   |       SRU.log
-    |   |       SRU05F0A.log
-    |   |       SRU05F0B.log
-    |   |       SRU05F0C.log
-    |   |       SRU05F0D.log
-    |   |       SRU05F0E.log
-    |   |       SRU05F0F.log
-    |   |       SRU05F10.log
-    |   |       SRU05F11.log
-    |   |       SRU05F12.log
+    |   |       SRU05F17.log
+    |   |       SRU05F18.log
+    |   |       SRU05F19.log
+    |   |       SRU05F1A.log
+    |   |       SRU05F1B.log
+    |   |       SRU05F1C.log
+    |   |       SRU05F1D.log
+    |   |       SRU05F1E.log
+    |   |       SRU05F1F.log
+    |   |       SRU05F20.log
     |   |       SRUDB.dat
     |   |       SRUDB.jfm
     |   |       SRUres00001.jrs
@@ -477940,7 +477912,6 @@ C:\
     |   |   IMG4BEC.tmp
     |   |   IMGEA20.tmp
     |   |   MpCmdRun.log
-    |   |   msedge_installer.log
     |   |   sleepstudy-report.json
     |   |   
     |   +---ArmouryCrateUpdate
@@ -483257,19 +483228,20 @@ C:\
     |   |   REDWAN-20260618-1234.log
     |   |   REDWAN-20260618-1304.log
     |   |   REDWAN-20260618-1325.log
+    |   |   REDWAN-20260618-1549.log
     |   |   whesvc_hang_trace.etl
     |   |   whesvc_input_delays_snap.etl
     |   |   
     |   +---DiagOutputDir
     |   |   \---Whesvc
     |   |       +---default
-    |   |       |   |   pool_tags_summary_2026-06-18_09_10_08_511.json
+    |   |       |   |   pool_tags_summary_2026-06-18_10_12_10_676.json
     |   |       |   |   
     |   |       |   \---whesvc_hang_trace_2026-06-18_09_00_08_848
     |   |       |           whesvc_hang_trace_2026-06-18_09_00_08_848.etl
     |   |       |           
     |   |       +---perf
-    |   |       |   |   perftrack_summary_2026-06-18_09_34_35_283.json
+    |   |       |   |   perftrack_summary_2026-06-18_10_24_58_166.json
     |   |       |   |   sys_perf_input_delays_2026-06-17_14_05_36_561.json
     |   |       |   |   
     |   |       |   +---whesvc_input_delays_snap_2026-06-18_09_19_56_868
@@ -678350,4 +678322,4 @@ C:\
             
 ```
 
-> Last updated: 2026-06-18 15:38
+> Last updated: 2026-06-18 16:39
