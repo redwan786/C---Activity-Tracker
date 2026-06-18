@@ -345,7 +345,7 @@ if (-not $firstRun) {
 }
 
 Set-Location -LiteralPath $root
-git add -A
+git add tracker/ README.md .gitignore
 git commit -m $msg
 git push
 Write-Host "Done! Pushed at $date" -ForegroundColor Green

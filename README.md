@@ -11,6 +11,7 @@
 | `ExtensionsOwn/` | 4 folder(s), 3 file(s) |
 | `inetpub/` | 0 folder(s), 0 file(s) |
 | `Intel/` | 1 folder(s), 0 file(s) |
+| `New folder/` | 0 folder(s), 1 file(s) |
 | `PerfLogs/` | 0 folder(s), 0 file(s) |
 | `Program Files/` | 45 folder(s), 1 file(s) |
 | `Program Files (x86)/` | 23 folder(s), 1 file(s) |
@@ -26,7 +27,7 @@
 ## Full Folder Tree
 
 ```Folder PATH listing
-Volume serial number is 00000220 2262:D77C
+Volume serial number is 00000190 2262:D77C
 C:\
 |   .gitignore
 |   DumpStack.log
@@ -210,6 +211,9 @@ C:\
 |                       
 +---inetpub
 +---Intel
++---New folder
+|       New Text Document.txt
+|       
 +---PerfLogs
 +---Program Files
 |   +---Android
@@ -83545,10 +83549,14 @@ C:\
 |       |   +---Custom Office Templates
 |       |   \---Zoom
 |       +---Downloads
+|       |   |   #1- INITIAL.cmd
+|       |   |   #2- UPDATE_CHANGES.cmd
+|       |   |   #3- RESET_CHANGES.cmd
 |       |   |   download (1).htm
 |       |   |   download (2).htm
 |       |   |   download (4).htm
 |       |   |   download.htm
+|       |   |   files.zip
 |       |   |   GitLab_Duo_CLI_Setup_Guide.md
 |       |   |   identifier (1).htm
 |       |   |   identifier (2).htm
@@ -483235,13 +483243,13 @@ C:\
     |   +---DiagOutputDir
     |   |   \---Whesvc
     |   |       +---default
-    |   |       |   |   pool_tags_summary_2026-06-18_10_12_10_676.json
+    |   |       |   |   pool_tags_summary_2026-06-18_10_43_10_992.json
     |   |       |   |   
     |   |       |   \---whesvc_hang_trace_2026-06-18_09_00_08_848
     |   |       |           whesvc_hang_trace_2026-06-18_09_00_08_848.etl
     |   |       |           
     |   |       +---perf
-    |   |       |   |   perftrack_summary_2026-06-18_10_24_58_166.json
+    |   |       |   |   perftrack_summary_2026-06-18_10_49_47_795.json
     |   |       |   |   sys_perf_input_delays_2026-06-17_14_05_36_561.json
     |   |       |   |   
     |   |       |   +---whesvc_input_delays_snap_2026-06-18_09_19_56_868
@@ -678322,4 +678330,4 @@ C:\
             
 ```
 
-> Last updated: 2026-06-18 16:39
+> Last updated: 2026-06-18 16:54
