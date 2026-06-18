@@ -26,7 +26,7 @@
 
 ---
 
-> **Note:** Full tree is 60.7 MB - showing top 2 levels only to keep README renderable on GitHub. All changes are tracked in [CHANGES.md](tracker/CHANGES.md).
+> **Note:** Drive root detected - showing top 2 levels only to keep README renderable on GitHub. All changes are tracked in [CHANGES.md](tracker/CHANGES.md).
 
 ## Folder Structure (Top 2 Levels)
 
@@ -290,4 +290,4 @@
 |   +---WUModels\
 ```
 
-> Last updated: 2026-06-18 20:56
+> Last updated: 2026-06-18 21:27
