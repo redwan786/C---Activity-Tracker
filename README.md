@@ -22,7 +22,7 @@
 | `System Volume Information/` | 0 folder(s), 0 file(s) |
 | `tracker/` | 0 folder(s), 9 file(s) |
 | `Users/` | 5 folder(s), 1 file(s) |
-| `Windows/` | 82 folder(s), 27 file(s) |
+| `Windows/` | 84 folder(s), 27 file(s) |
 
 ---
 
@@ -183,6 +183,7 @@
 |   +---apppatch\
 |   +---AppReadiness\
 |   +---assembly\
+|   +---ASUS\
 |   +---bcastdvr\
 |       bfsvc.exe
 |   +---Boot\
@@ -218,6 +219,7 @@
 |   +---Installer\
 |   +---L2Schemas\
 |   +---LanguageOverlayCache\
+|   +---LastGood.Tmp\
 |   +---LiveKernelReports\
 |   +---Logs\
 |   +---Media\
@@ -290,4 +292,4 @@
 |   +---WUModels\
 ```
 
-> Last updated: 2026-06-18 22:02
+> Last updated: 2026-06-21 11:18
