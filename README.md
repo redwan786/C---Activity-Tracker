@@ -15,14 +15,14 @@
 | `Intel/` | 1 folder(s), 0 file(s) |
 | `New folder/` | 0 folder(s), 1 file(s) |
 | `PerfLogs/` | 0 folder(s), 0 file(s) |
-| `Program Files/` | 45 folder(s), 1 file(s) |
-| `Program Files (x86)/` | 23 folder(s), 1 file(s) |
-| `ProgramData/` | 29 folder(s), 1 file(s) |
+| `Program Files/` | 47 folder(s), 1 file(s) |
+| `Program Files (x86)/` | 26 folder(s), 1 file(s) |
+| `ProgramData/` | 30 folder(s), 1 file(s) |
 | `Recovery/` | 0 folder(s), 1 file(s) |
 | `System Volume Information/` | 0 folder(s), 0 file(s) |
 | `tracker/` | 0 folder(s), 9 file(s) |
 | `Users/` | 5 folder(s), 1 file(s) |
-| `Windows/` | 84 folder(s), 27 file(s) |
+| `Windows/` | 83 folder(s), 22 file(s) |
 
 ---
 
@@ -42,9 +42,9 @@
 |   +---S-1-5-21-3607203203-1435904329-4271638450-1000\
 +---Documents and Settings\
 +---ExtensionsOwn\
-|       c.txt
 |   +---claude-counter\
 |       claude-counter.zip
+|       ClaudeToken&ContexTransfer.zip
 |   +---contextcapsule\
 |       contextcapsule-unpacked-v0.4.0.zip
 |   +---tab-toggle-extension\
@@ -80,12 +80,14 @@
 |   +---Microsoft Office 15\
 |   +---ModifiableWindowsApps\
 |   +---Mozilla Firefox\
+|   +---MSBuild\
 |   +---nodejs\
 |   +---Notepad++\
 |   +---NVIDIA Corporation\
 |   +---PDF24\
 |   +---Proton\
 |   +---Python314\
+|   +---Reference Assemblies\
 |   +---Subtitle Edit\
 |   +---Uninstall Information\
 |   +---VideoLAN\
@@ -104,6 +106,7 @@
 |   +---WinRAR\
 +---Program Files (x86)\
 |   +---ASUS\
+|   +---Avica\
 |   +---Common Files\
 |       desktop.ini
 |   +---dotnet\
@@ -116,8 +119,10 @@
 |   +---Microsoft\
 |   +---Microsoft.NET\
 |   +---Mozilla Maintenance Service\
+|   +---MSBuild\
 |   +---MSI Afterburner\
 |   +---NVIDIA Corporation\
+|   +---Reference Assemblies\
 |   +---RivaTuner Statistics Server\
 |   +---Skillbrains\
 |   +---Windows Defender\
@@ -131,6 +136,7 @@
 |   +---Apple\
 |   +---Application Data\
 |   +---ASUS\
+|   +---Avica\
 |   +---Claude\
 |   +---Desktop\
 |   +---Documents\
@@ -198,7 +204,6 @@
 |   +---diagnostics\
 |   +---DiagTrack\
 |   +---DigitalLocker\
-|       DirectX.log
 |   +---Downloaded Program Files\
 |   +---ELAMBKUP\
 |   +---en-US\
@@ -219,7 +224,6 @@
 |   +---Installer\
 |   +---L2Schemas\
 |   +---LanguageOverlayCache\
-|   +---LastGood.Tmp\
 |   +---LiveKernelReports\
 |   +---Logs\
 |   +---Media\
@@ -235,7 +239,6 @@
 |   +---Offline Web Pages\
 |   +---Panther\
 |   +---Performance\
-|       PFRO.log
 |   +---PLA\
 |   +---PolicyDefinitions\
 |   +---Prefetch\
@@ -256,8 +259,6 @@
 |   +---ServiceState\
 |   +---servicing\
 |   +---Setup\
-|       setupact.log
-|       setuperr.log
 |   +---ShellComponents\
 |   +---ShellExperiences\
 |   +---SKB\
@@ -285,11 +286,10 @@
 |   +---Web\
 |       win.ini
 |       WindowsShell.Manifest
-|       WindowsUpdate.log
 |       winhlp32.exe
 |   +---WinSxS\
 |       WMSysPr9.prx
 |   +---WUModels\
 ```
 
-> Last updated: 2026-06-21 11:18
+> Last updated: 2026-06-25 21:13
