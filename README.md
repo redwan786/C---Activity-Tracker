@@ -10,19 +10,18 @@
 |--------|----------|
 | `$Recycle.Bin/` | 2 folder(s), 0 file(s) |
 | `Documents and Settings/` | 0 folder(s), 0 file(s) |
-| `ExtensionsOwn/` | 4 folder(s), 3 file(s) |
+| `ExtensionsOwn/` | 4 folder(s), 4 file(s) |
 | `inetpub/` | 0 folder(s), 0 file(s) |
 | `Intel/` | 1 folder(s), 0 file(s) |
-| `New folder/` | 0 folder(s), 1 file(s) |
 | `PerfLogs/` | 0 folder(s), 0 file(s) |
-| `Program Files/` | 47 folder(s), 1 file(s) |
-| `Program Files (x86)/` | 26 folder(s), 1 file(s) |
-| `ProgramData/` | 30 folder(s), 1 file(s) |
+| `Program Files/` | 49 folder(s), 1 file(s) |
+| `Program Files (x86)/` | 25 folder(s), 1 file(s) |
+| `ProgramData/` | 27 folder(s), 1 file(s) |
 | `Recovery/` | 0 folder(s), 1 file(s) |
 | `System Volume Information/` | 0 folder(s), 0 file(s) |
 | `tracker/` | 0 folder(s), 9 file(s) |
 | `Users/` | 5 folder(s), 1 file(s) |
-| `Windows/` | 83 folder(s), 22 file(s) |
+| `Windows/` | 83 folder(s), 26 file(s) |
 
 ---
 
@@ -35,7 +34,6 @@
 +--- DumpStack.log
 +--- DumpStack.log.tmp
 +--- pagefile.sys
-+--- README.md
 +--- swapfile.sys
 +---$Recycle.Bin\
 |   +---S-1-5-18\
@@ -47,13 +45,12 @@
 |       ClaudeToken&ContexTransfer.zip
 |   +---contextcapsule\
 |       contextcapsule-unpacked-v0.4.0.zip
+|       knowledgemaster_extention.zip
 |   +---tab-toggle-extension\
 |   +---TrafficMonitorv2\
 +---inetpub\
 +---Intel\
 |   +---GfxCPLBatchFiles\
-+---New folder\
-|       New Text Document.txt
 +---PerfLogs\
 +---Program Files\
 |   +---Android\
@@ -104,13 +101,14 @@
 |   +---WindowsApps.tmp\
 |   +---WindowsPowerShell\
 |   +---WinRAR\
+|   +---WizTree\
+|   +---WSL\
 +---Program Files (x86)\
 |   +---ASUS\
 |   +---Avica\
 |   +---Common Files\
 |       desktop.ini
 |   +---dotnet\
-|   +---Epic Games\
 |   +---Google\
 |   +---InstallShield Installation Information\
 |   +---Intel\
@@ -133,15 +131,12 @@
 |   +---Windows Sidebar\
 |   +---WindowsPowerShell\
 +---ProgramData\
-|   +---Apple\
 |   +---Application Data\
 |   +---ASUS\
 |   +---Avica\
 |   +---Claude\
 |   +---Desktop\
 |   +---Documents\
-|   +---Epic\
-|   +---EpicInstallerTemp\
 |   +---Foxit Software\
 |   +---IDM\
 |   +---Intel\
@@ -239,6 +234,7 @@
 |   +---Offline Web Pages\
 |   +---Panther\
 |   +---Performance\
+|       PFRO.log
 |   +---PLA\
 |   +---PolicyDefinitions\
 |   +---Prefetch\
@@ -259,6 +255,8 @@
 |   +---ServiceState\
 |   +---servicing\
 |   +---Setup\
+|       setupact.log
+|       setuperr.log
 |   +---ShellComponents\
 |   +---ShellExperiences\
 |   +---SKB\
@@ -286,10 +284,11 @@
 |   +---Web\
 |       win.ini
 |       WindowsShell.Manifest
+|       WindowsUpdate.log
 |       winhlp32.exe
 |   +---WinSxS\
 |       WMSysPr9.prx
 |   +---WUModels\
 ```
 
-> Last updated: 2026-06-25 21:13
+> Last updated: 2026-07-15 20:39
